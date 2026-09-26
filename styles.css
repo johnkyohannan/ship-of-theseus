@@ -1,0 +1,23 @@
+body {
+  font-family: Arial;
+  background-color: white;
+  margin: 20px;
+}
+
+h1 {
+  color: navy;
+}
+
+a {
+  margin-right: 10px;
+}
+
+textarea {
+  width: 400px;
+  height: 150px;
+}
+
+pre {
+  background-color: lightgray;
+  padding: 10px;
+}
