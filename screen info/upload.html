@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Submit Files</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Submit Your Files</h1>
+      <nav>
+        <a href="home.html">Home</a>
+        <a href="upload.html">Upload</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="instructions">
+        <h2>Instructions</h2>
+        <ul id="instructions-list"></ul>
+      </section>
+
+      <section>
+        <form id="upload-form" action="/upload" method="POST" enctype="multipart/form-data">
+          <label for="files">Choose your files:</label>
+          <div class="file-box" id="file-box">
+            <input type="file" id="files" name="files" multiple>
+            <p>...or drag and drop files into this box</p>
+          </div>
+
+          <ul id="file-list"></ul>
+
+          <button type="submit" class="submit-button">Submit</button>
+        </form>
+        <p id="message" class="message"></p>
+      </section>
+    </main>
+
+  </div>
+
+  <script src="upload.js"></script>
+</body>
+</html>
