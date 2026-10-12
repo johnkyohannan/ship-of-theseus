@@ -1,32 +1,25 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ship of Theseus - Export</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
   <h1>Ship of Theseus</h1>
-
-  <p>
+  <nav>
     <a href="index.html">Home</a>
     <a href="upload.html">Upload</a>
     <a href="review.html">Review</a>
-    <a href="debug.html">Cleaned Code</a>
-    <a href="explanation.html">Explanation</a>
-    <a href="security.html">Security</a>
-    <a href="export.html">Export</a>
-  </p>
-
-  <hr>
-
+    <a class="current" href="export.html" aria-current="page">Export</a>
+  </nav>
   <h2>Export Code</h2>
+  <p>Your cleaned code:</p>
+  <pre>def rectangle_area(width, height):
+    return width * height
 
-  <p>Your final code:</p>
-  <pre>Final code will show here.</pre>
-
-  <button>Copy</button>
-  <button>Download</button>
-
+print(rectangle_area(4, 5))</pre>
+  <p><a class="button" href="review.html">Back to review</a></p>
 </body>
 </html>
