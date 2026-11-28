@@ -1,0 +1,84 @@
+/* flexbox to center container */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #eef1f4;
+  font-family: Arial, sans-serif;
+}
+
+/* display area */
+.container {
+  width: 560px;
+  padding: 30px;
+  border: 2px solid #333333;
+  background-color: white;
+}
+
+/* instructions display */
+.instructions {
+  margin-bottom: 20px;
+  padding: 15px;
+  border: 1px solid #999999;
+  background-color: #f2f2f2;
+}
+
+/* file input box */
+.file-box {
+  margin-bottom: 20px;
+  padding: 20px;
+  border: 2px dashed #4682b4;
+}
+
+/* script.js adds this class while a file is being dragged over the box. */
+.highlight {
+  background-color: #e4edf6;
+}
+
+/* Each chosen file is a row: the name on the left, the Remove button on the right. */
+#file-list {
+  padding: 0;
+  list-style: none;
+}
+#file-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.remove-button {
+  cursor: pointer;
+}
+
+.submit-button {
+  width: 100%;
+  padding: 10px;
+  background-color: #4682b4;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.message { margin-top: 15px; }
+.success { color: green; }
+.error   { color: red; }
+
+nav {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+ 
+.update-box {
+  padding: 15px;
+  border: 1px solid #999999;
+  background-color: #f2f2f2;
+}
+.update-date {
+  margin-top: 0;
+  font-weight: bold;
+}
