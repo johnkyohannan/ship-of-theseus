@@ -5,6 +5,10 @@ body {
   background: white;
 }
 
+.section {
+  display: none;
+}
+
 h1 {
   color: #0078d4;
 }
