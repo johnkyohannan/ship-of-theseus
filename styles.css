@@ -1,84 +1,28 @@
 body {
-  margin: 24px;
-  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
-  color: #202020;
-  background: #f3f3f3;
+  margin: 20px;
+  font-family: Arial, sans-serif;
+  color: black;
+  background: white;
 }
 
 h1 {
   color: #0078d4;
 }
 
-h2 {
-  color: #333;
-}
-
-nav {
-  margin: 20px 0;
-  padding: 10px 0;
-  border-top: 1px solid #d6d6d6;
-  border-bottom: 1px solid #d6d6d6;
+a {
+  color: #0067c0;
 }
 
 nav a {
-  display: inline-block;
-  margin-right: 4px;
-  padding: 6px 10px;
-  border-radius: 2px;
-  color: #0067c0;
-  text-decoration: none;
+  margin-right: 10px;
 }
 
-nav a:hover {
-  background: #e5e5e5;
-  text-decoration: underline;
-}
-
-nav a.current {
-  background: #e5f1fb;
-  color: #004578;
-}
-
-.button {
-  display: inline-block;
-  padding: 8px 12px;
-  border: 1px solid #005a9e;
-  border-radius: 2px;
-  background: #0078d4;
-  color: #fff;
-  text-decoration: none;
-}
-
-.button:hover {
-  background: #0067b8;
-}
-
-textarea,
-select,
-pre {
+textarea {
   display: block;
   max-width: 100%;
-  padding: 10px;
-  border: 1px solid #8a8886;
-  border-radius: 2px;
-  background: #fff;
-  color: #202020;
-  font: inherit;
-}
-
-select {
-  padding: 6px 8px;
-}
-
-textarea:focus,
-select:focus,
-a:focus {
-  outline: 2px solid #0078d4;
-  outline-offset: 2px;
 }
 
 pre {
-  background: #e8e8e8;
-  font-family: Consolas, monospace;
-  white-space: pre-wrap;
+  padding: 10px;
+  background: #eeeeee;
 }

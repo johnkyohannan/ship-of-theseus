@@ -1,29 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ship of Theseus - Upload</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <h1>Ship of Theseus</h1>
   <nav>
-    <a href="index.html">Home</a>
-    <a class="current" href="upload.html" aria-current="page">Upload</a>
+    <a href="main.html">Home</a>
+    <a href="upload.html">Upload</a>
     <a href="review.html">Review</a>
     <a href="export.html">Export</a>
   </nav>
   <h2>Upload Code</h2>
-  <p>Select a language:</p>
-  <select aria-label="Select a language">
+  <p><label for="language">Select a language:</label></p>
+  <select id="language">
     <option>Python</option>
     <option>JavaScript</option>
     <option>Java</option>
     <option>C++</option>
   </select>
-  <p>Paste your code:</p>
-  <textarea aria-label="Paste your code" rows="8" cols="50"></textarea>
-  <p><a class="button" href="review.html">Continue to review</a></p>
+  <p><label for="code">Paste your code:</label></p>
+  <textarea id="code" rows="8" cols="50"></textarea>
+  <p><a href="review.html">Continue to review</a></p>
 </body>
 </html>
