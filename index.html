@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Ship of Theseus</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1>Ship of Theseus</h1>
+
+  <p id="nav">
+    <a href="#" id="nav-home">Home</a>
+    <a href="#" id="nav-upload">Upload</a>
+    <a href="#" id="nav-review">Review</a>
+    <a href="#" id="nav-debug">Cleaned Code</a>
+    <a href="#" id="nav-explanation">Explanation</a>
+    <a href="#" id="nav-security">Security</a>
+    <a href="#" id="nav-export">Export</a>
+  </p>
+
+  <hr>
+
+  <!-- HOME SECTION -->
+  <div id="home" class="section">
+    <h2>Developer Dashboard</h2>
+    <p>Welcome! This app cleans up and explains your code.</p>
+    <p>Click Upload to start.</p>
+  </div>
+
+  <!-- UPLOAD SECTION -->
+  <div id="upload" class="section">
+    <h2>Upload Code</h2>
+
+    <p>Pick a language:</p>
+    <select id="language">
+      <option>Python</option>
+      <option>JavaScript</option>
+      <option>Java</option>
+      <option>C++</option>
+      <option>Other</option>
+    </select>
+
+    <p>Paste your code here:</p>
+    <textarea id="code-input"></textarea>
+
+    <br>
+    <button id="submit-btn">Submit</button>
+  </div>
+
+  <!-- REVIEW SECTION -->
+  <div id="review" class="section">
+    <h2>Review Screen</h2>
+
+    <p>Your code:</p>
+    <pre id="review-code">Your code will show here.</pre>
+
+    <p>Language: <span id="review-language">(goes here)</span></p>
+
+    <button id="clean-btn">Clean My Code</button>
+  </div>
+
+  <!-- DEBUG SECTION -->
+  <div id="debug" class="section">
+    <h2>Cleaned Code</h2>
+
+    <p>Old code:</p>
+    <pre id="old-code">Old code will show here.</pre>
+
+    <p>New cleaned code:</p>
+    <pre id="new-code">Cleaned code will show here.</pre>
+
+    <button id="copy-btn">Copy</button>
+  </div>
+
+  <!-- EXPLANATION SECTION -->
+  <div id="explanation" class="section">
+    <h2>Explanation</h2>
+
+    <p>What the code does:</p>
+    <p id="explanation-text">The explanation will show here.</p>
+
+    <p>Tips for cleaner code:</p>
+    <p id="tips-text">Tips will show here.</p>
+  </div>
+
+  <!-- SECURITY SECTION -->
+  <div id="security" class="section">
+    <h2>Security Issues</h2>
+
+    <p>Problems in the old code:</p>
+    <p id="old-security">Old problems will show here.</p>
+
+    <p>Problems in the new code:</p>
+    <p id="new-security">New problems will show here.</p>
+  </div>
+
+  <!-- EXPORT SECTION -->
+  <div id="export" class="section">
+    <h2>Export Code</h2>
+
+    <p>Your final code:</p>
+    <pre id="final-code">Final code will show here.</pre>
+
+    <button id="export-copy-btn">Copy</button>
+    <button id="export-download-btn">Download</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
